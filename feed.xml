@@ -3,44 +3,16 @@
     <title>alexcarchive</title>
     <link href="https://alexc-9.github.io/feed.xml" rel="self" />
     <link href="https://alexc-9.github.io" />
-    <updated>2026-12-01T21:34:51-05:00</updated>
+    <updated>2026-12-02T22:17:56-05:00</updated>
     <author>
-        <name>Alex Chang</name>
+        <name>alexc</name>
     </author>
     <id>https://alexc-9.github.io</id>
 
     <entry>
-        <title>2025.08.24 / Square Jam</title>
-        <author>
-            <name>Alex Chang</name>
-        </author>
-        <link href="https://alexc-9.github.io/square-jam-20250824.html"/>
-        <id>https://alexc-9.github.io/square-jam-20250824.html</id>
-        <media:content url="https://alexc-9.github.io/media/posts/6/250814_squarejam.png" medium="image" />
-            <category term="Puzzles"/>
-
-        <updated>2026-08-24T23:08:58-04:00</updated>
-            <summary></summary>
-        <content></content>
-    </entry>
-    <entry>
-        <title>2025.08.17 / Mullions</title>
-        <author>
-            <name>Alex Chang</name>
-        </author>
-        <link href="https://alexc-9.github.io/mullions.html"/>
-        <id>https://alexc-9.github.io/mullions.html</id>
-        <media:content url="https://alexc-9.github.io/media/posts/5/250817_mullions.png" medium="image" />
-            <category term="Puzzles"/>
-
-        <updated>2026-08-24T23:03:28-04:00</updated>
-            <summary></summary>
-        <content></content>
-    </entry>
-    <entry>
         <title>Tiny Retreat</title>
         <author>
-            <name>Alex Chang</name>
+            <name>alexc</name>
         </author>
         <link href="https://alexc-9.github.io/tiny-retreat.html"/>
         <id>https://alexc-9.github.io/tiny-retreat.html</id>
@@ -64,7 +36,7 @@
     <entry>
         <title>Balsa Tower</title>
         <author>
-            <name>Alex Chang</name>
+            <name>alexc</name>
         </author>
         <link href="https://alexc-9.github.io/balsa-tower.html"/>
         <id>https://alexc-9.github.io/balsa-tower.html</id>
@@ -89,7 +61,7 @@
     <entry>
         <title>Wave Pavilion</title>
         <author>
-            <name>Alex Chang</name>
+            <name>alexc</name>
         </author>
         <link href="https://alexc-9.github.io/wave-pavilion.html"/>
         <id>https://alexc-9.github.io/wave-pavilion.html</id>
@@ -109,6 +81,90 @@
                 <figure class="post__image"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/1/wavepavilion_rendered-2.png" alt="" width="750" height="436" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/1/responsive/wavepavilion_rendered-2-xs.png 300w ,https://alexc-9.github.io/media/posts/1/responsive/wavepavilion_rendered-2-sm.png 480w ,https://alexc-9.github.io/media/posts/1/responsive/wavepavilion_rendered-2-md.png 768w ,https://alexc-9.github.io/media/posts/1/responsive/wavepavilion_rendered-2-lg.png 1024w"></figure>
 <p><strong>Wave Pavilion | </strong><em>AE 125 Structural Studio</em></p>
 <p> </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>[#3] Mullions (Windoku)</title>
+        <author>
+            <name>alexc</name>
+        </author>
+        <link href="https://alexc-9.github.io/mullions.html"/>
+        <id>https://alexc-9.github.io/mullions.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/5/250817_mullions.png" medium="image" />
+            <category term="Puzzles"/>
+
+        <updated>2025-08-17T00:00:00-04:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://alexc-9.github.io/media/posts/5/250817_mullions.png" alt="" />
+                    Solve here Rules Normal Sudoku rules apply: Place the digits 1 to&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://alexc-9.github.io/media/posts/5/250817_mullions.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/5/250817_mullions-2.png" alt="" width="512" height="512" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/5/responsive/250817_mullions-2-xs.png 300w ,https://alexc-9.github.io/media/posts/5/responsive/250817_mullions-2-sm.png 480w ,https://alexc-9.github.io/media/posts/5/responsive/250817_mullions-2-md.png 768w ,https://alexc-9.github.io/media/posts/5/responsive/250817_mullions-2-lg.png 1024w"></figure>
+<p class="align-center" data-pm-slice="1 1 []"><a href="https://sudokupad.app/x961u2i2nv">Solve here</a></p>
+<p data-pm-slice="1 1 []"><strong>Rules</strong></p>
+<p>Normal Sudoku rules apply: Place the digits 1 to 9 once each in every row, column, and 3x3 box.</p>
+<p>Windoku: Gray regions act as extra 3x3 boxes which must also contain the digits 1 to 9.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>[#2] Square Jam</title>
+        <author>
+            <name>alexc</name>
+        </author>
+        <link href="https://alexc-9.github.io/square-jam-20250824.html"/>
+        <id>https://alexc-9.github.io/square-jam-20250824.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/6/250814_squarejam.png" medium="image" />
+            <category term="Puzzles"/>
+
+        <updated>2025-08-14T00:00:00-04:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://alexc-9.github.io/media/posts/6/250814_squarejam.png" alt="" />
+                    Solve here Rules: Draw some edges of cells to divide the grid&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://alexc-9.github.io/media/posts/6/250814_squarejam.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image align-center post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/6/250814_squarejam-2.png" alt="" width="494" height="494" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/6/responsive/250814_squarejam-2-xs.png 300w ,https://alexc-9.github.io/media/posts/6/responsive/250814_squarejam-2-sm.png 480w ,https://alexc-9.github.io/media/posts/6/responsive/250814_squarejam-2-md.png 768w ,https://alexc-9.github.io/media/posts/6/responsive/250814_squarejam-2-lg.png 1024w"></figure>
+<p class="align-center" data-pm-slice="1 1 []"><a href="https://puzz.link/p?squarejam/10/10/zh1i3m2x1i3m2zj1n1" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p data-pm-slice="1 1 []"><strong>Rules:</strong></p>
+<p>Draw some edges of cells to divide the grid into squares. Edges must not meet in a 4-way intersection (i.e. a + shape). A number indicates the side length of the square it is in.</p>
+<p><a href="https://puzz.link/p?squarejam/6/6/n2j2g2j3g2j1n" target="_blank" rel="nofollow noopener noreferrer">Example Square Jam</a></p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>[#1] Simple Loop</title>
+        <author>
+            <name>alexc</name>
+        </author>
+        <link href="https://alexc-9.github.io/20250810-simple-loop.html"/>
+        <id>https://alexc-9.github.io/20250810-simple-loop.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/7/250810_simpleloop-2.png" medium="image" />
+            <category term="Puzzles"/>
+
+        <updated>2025-08-10T00:00:00-04:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://alexc-9.github.io/media/posts/7/250810_simpleloop-2.png" alt="" />
+                    Solve here Rules Draw a single non-intersecting, non-overlapping loop through all unshaded&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://alexc-9.github.io/media/posts/7/250810_simpleloop-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image align-center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/7/250810_simpleloop.png" alt="" width="494" height="494" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/7/responsive/250810_simpleloop-xs.png 300w ,https://alexc-9.github.io/media/posts/7/responsive/250810_simpleloop-sm.png 480w ,https://alexc-9.github.io/media/posts/7/responsive/250810_simpleloop-md.png 768w ,https://alexc-9.github.io/media/posts/7/responsive/250810_simpleloop-lg.png 1024w"></figure>
+<p class="align-center"><a href="https://puzz.link/p?simpleloop/10/10/20040g80010ggg000404" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p data-pm-slice="1 1 []"><strong>Rules</strong></p>
+<p>Draw a single non-intersecting, non-overlapping loop through all unshaded cells.</p>
+<p><a href="https://puzz.link/p?simpleloop/6/6/g0140g00" target="_blank" rel="nofollow noopener noreferrer">Example Simple Loop</a></p>
             ]]>
         </content>
     </entry>
