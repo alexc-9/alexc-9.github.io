@@ -3,7 +3,7 @@
     <title>alexcarchive</title>
     <link href="https://alexc-9.github.io/feed.xml" rel="self" />
     <link href="https://alexc-9.github.io" />
-    <updated>2026-12-02T22:17:56-05:00</updated>
+    <updated>2026-12-03T22:56:23-05:00</updated>
     <author>
         <name>alexc</name>
     </author>
@@ -85,86 +85,197 @@
         </content>
     </entry>
     <entry>
-        <title>[#3] Mullions (Windoku)</title>
+        <title>[#12] Solysium (Midloop)</title>
         <author>
             <name>alexc</name>
         </author>
-        <link href="https://alexc-9.github.io/mullions.html"/>
-        <id>https://alexc-9.github.io/mullions.html</id>
-        <media:content url="https://alexc-9.github.io/media/posts/5/250817_mullions.png" medium="image" />
+        <link href="https://alexc-9.github.io/4-shakashaka-9.html"/>
+        <id>https://alexc-9.github.io/4-shakashaka-9.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/16/251005_midloop-2.png" medium="image" />
             <category term="Puzzles"/>
 
-        <updated>2025-08-17T00:00:00-04:00</updated>
+        <updated>2025-10-05T00:00:00-04:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://alexc-9.github.io/media/posts/5/250817_mullions.png" alt="" />
-                    Solve here Rules Normal Sudoku rules apply: Place the digits 1 to&hellip;
+                        <img src="https://alexc-9.github.io/media/posts/16/251005_midloop-2.png" alt="" />
+                    Solve here Rules Draw a single orthogonally connected loop through some cells.
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://alexc-9.github.io/media/posts/5/250817_mullions.png" class="type:primaryImage" alt="" /></p>
-                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/5/250817_mullions-2.png" alt="" width="512" height="512" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/5/responsive/250817_mullions-2-xs.png 300w ,https://alexc-9.github.io/media/posts/5/responsive/250817_mullions-2-sm.png 480w ,https://alexc-9.github.io/media/posts/5/responsive/250817_mullions-2-md.png 768w ,https://alexc-9.github.io/media/posts/5/responsive/250817_mullions-2-lg.png 1024w"></figure>
-<p class="align-center" data-pm-slice="1 1 []"><a href="https://sudokupad.app/x961u2i2nv">Solve here</a></p>
-<p data-pm-slice="1 1 []"><strong>Rules</strong></p>
-<p>Normal Sudoku rules apply: Place the digits 1 to 9 once each in every row, column, and 3x3 box.</p>
-<p>Windoku: Gray regions act as extra 3x3 boxes which must also contain the digits 1 to 9.</p>
+                    <p><img src="https://alexc-9.github.io/media/posts/16/251005_midloop-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/16/251005_midloop.png" alt="" width="494" height="494" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/16/responsive/251005_midloop-xs.png 300w ,https://alexc-9.github.io/media/posts/16/responsive/251005_midloop-sm.png 480w ,https://alexc-9.github.io/media/posts/16/responsive/251005_midloop-md.png 768w ,https://alexc-9.github.io/media/posts/16/responsive/251005_midloop-lg.png 1024w"></figure><a href="https://puzz.link/p?mines/10/10/h3m1h2g3g5g3g5q3g1h2h5j5l2j2h5h3g3q2g2g1g5g3h1m2h" target="_blank" rel="noopener noreferrer"></a></p>
+<p class="align-center"><a href="https://puzz.link/p?midloop/10/10/jdfzkdbfsbdffzk5fsbdffw7dfmbffkfsdfzhdfzhdf" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p><strong>Rules</strong></p>
+<p>Draw a single orthogonally connected loop through some cells. The loop cannot branch, touch, or overlap itself. Every black dot indicates the midpoint of a line segment of the loop.</p>
+<p><a href="https://puzz.link/rules.html?midloop" target="_blank" rel="noopener noreferrer">Example</a></p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>[#2] Square Jam</title>
+        <title>[#11] Merrenness (Akari)</title>
         <author>
             <name>alexc</name>
         </author>
-        <link href="https://alexc-9.github.io/square-jam-20250824.html"/>
-        <id>https://alexc-9.github.io/square-jam-20250824.html</id>
-        <media:content url="https://alexc-9.github.io/media/posts/6/250814_squarejam.png" medium="image" />
+        <link href="https://alexc-9.github.io/4-shakashaka-8.html"/>
+        <id>https://alexc-9.github.io/4-shakashaka-8.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/15/251002_akari-2.png" medium="image" />
             <category term="Puzzles"/>
 
-        <updated>2025-08-14T00:00:00-04:00</updated>
+        <updated>2025-10-02T00:00:00-04:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://alexc-9.github.io/media/posts/6/250814_squarejam.png" alt="" />
-                    Solve here Rules: Draw some edges of cells to divide the grid&hellip;
+                        <img src="https://alexc-9.github.io/media/posts/15/251002_akari-2.png" alt="" />
+                    Solve here Rules Place lights in some cells to illuminate every empty&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://alexc-9.github.io/media/posts/6/250814_squarejam.png" class="type:primaryImage" alt="" /></p>
-                <figure class="post__image align-center post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/6/250814_squarejam-2.png" alt="" width="494" height="494" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/6/responsive/250814_squarejam-2-xs.png 300w ,https://alexc-9.github.io/media/posts/6/responsive/250814_squarejam-2-sm.png 480w ,https://alexc-9.github.io/media/posts/6/responsive/250814_squarejam-2-md.png 768w ,https://alexc-9.github.io/media/posts/6/responsive/250814_squarejam-2-lg.png 1024w"></figure>
-<p class="align-center" data-pm-slice="1 1 []"><a href="https://puzz.link/p?squarejam/10/10/zh1i3m2x1i3m2zj1n1" target="_blank" rel="noopener noreferrer">Solve here</a></p>
-<p data-pm-slice="1 1 []"><strong>Rules:</strong></p>
-<p>Draw some edges of cells to divide the grid into squares. Edges must not meet in a 4-way intersection (i.e. a + shape). A number indicates the side length of the square it is in.</p>
-<p><a href="https://puzz.link/p?squarejam/6/6/n2j2g2j3g2j1n" target="_blank" rel="nofollow noopener noreferrer">Example Square Jam</a></p>
+                    <p><img src="https://alexc-9.github.io/media/posts/15/251002_akari-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/15/251002_akari.png" alt="" width="494" height="494" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/15/responsive/251002_akari-xs.png 300w ,https://alexc-9.github.io/media/posts/15/responsive/251002_akari-sm.png 480w ,https://alexc-9.github.io/media/posts/15/responsive/251002_akari-md.png 768w ,https://alexc-9.github.io/media/posts/15/responsive/251002_akari-lg.png 1024w"></figure><a href="https://puzz.link/p?mines/10/10/h3m1h2g3g5g3g5q3g1h2h5j5l2j2h5h3g3q2g2g1g5g3h1m2h" target="_blank" rel="noopener noreferrer"></a></p>
+<p class="align-center"><a href="https://puzz.link/p?akari/10/10/rcickclchcpchclcpcqci" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p><strong>Rules</strong></p>
+<p>Place lights in some cells to illuminate every empty cell. Lights illuminate their own cell and every cell they can see horizontally and vertically until hitting a shaded cell. Lights cannot illuminate each other. Numbers indicate how many bulbs are in orthogonally neighbouring cells (up to 4).</p>
+<p><a href="https://puzz.link/rules.html?lightup" target="_blank" rel="noopener noreferrer">Example</a></p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>[#1] Simple Loop</title>
+        <title>[#10] Coffee Milk</title>
         <author>
             <name>alexc</name>
         </author>
-        <link href="https://alexc-9.github.io/20250810-simple-loop.html"/>
-        <id>https://alexc-9.github.io/20250810-simple-loop.html</id>
-        <media:content url="https://alexc-9.github.io/media/posts/7/250810_simpleloop-2.png" medium="image" />
+        <link href="https://alexc-9.github.io/4-shakashaka-7.html"/>
+        <id>https://alexc-9.github.io/4-shakashaka-7.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/14/250929_coffeemilk-2.png" medium="image" />
             <category term="Puzzles"/>
 
-        <updated>2025-08-10T00:00:00-04:00</updated>
+        <updated>2025-09-29T00:00:00-04:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://alexc-9.github.io/media/posts/7/250810_simpleloop-2.png" alt="" />
-                    Solve here Rules Draw a single non-intersecting, non-overlapping loop through all unshaded&hellip;
+                        <img src="https://alexc-9.github.io/media/posts/14/250929_coffeemilk-2.png" alt="" />
+                    Solve here Rules Draw vertical and horizontal lines to connect some circles.
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://alexc-9.github.io/media/posts/7/250810_simpleloop-2.png" class="type:primaryImage" alt="" /></p>
-                <figure class="post__image align-center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/7/250810_simpleloop.png" alt="" width="494" height="494" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/7/responsive/250810_simpleloop-xs.png 300w ,https://alexc-9.github.io/media/posts/7/responsive/250810_simpleloop-sm.png 480w ,https://alexc-9.github.io/media/posts/7/responsive/250810_simpleloop-md.png 768w ,https://alexc-9.github.io/media/posts/7/responsive/250810_simpleloop-lg.png 1024w"></figure>
-<p class="align-center"><a href="https://puzz.link/p?simpleloop/10/10/20040g80010ggg000404" target="_blank" rel="noopener noreferrer">Solve here</a></p>
-<p data-pm-slice="1 1 []"><strong>Rules</strong></p>
-<p>Draw a single non-intersecting, non-overlapping loop through all unshaded cells.</p>
-<p><a href="https://puzz.link/p?simpleloop/6/6/g0140g00" target="_blank" rel="nofollow noopener noreferrer">Example Simple Loop</a></p>
+                    <p><img src="https://alexc-9.github.io/media/posts/14/250929_coffeemilk-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/14/250929_coffeemilk.png" alt="" width="446" height="446" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/14/responsive/250929_coffeemilk-xs.png 300w ,https://alexc-9.github.io/media/posts/14/responsive/250929_coffeemilk-sm.png 480w ,https://alexc-9.github.io/media/posts/14/responsive/250929_coffeemilk-md.png 768w ,https://alexc-9.github.io/media/posts/14/responsive/250929_coffeemilk-lg.png 1024w"></figure><a href="https://puzz.link/p?mines/10/10/h3m1h2g3g5g3g5q3g1h2h5j5l2j2h5h3g3q2g2g1g5g3h1m2h" target="_blank" rel="noopener noreferrer"></a></p>
+<p class="align-center"><a href="https://puzz.link/p?coffeemilk/9/9/1a1a1a1a2a2a2a.a1a1a.a2a2a2a2a1a1a.a1a1a.a2a2a.a1a1a2a2a2a2a.a2a2a.a1a2a2a1a1a1a1" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p><strong>Rules</strong></p>
+<p>Draw vertical and horizontal lines to connect some circles. Lines cannot cross, and a line cannot join a white circle with a black circle. Each connected group of circles must have an equal number of white and black circles, and exactly 1 gray circle.</p>
+<p><a href="https://puzz.link/rules.html?coffeemilk" target="_blank" rel="noopener noreferrer">Example</a></p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>[#9] Barns</title>
+        <author>
+            <name>alexc</name>
+        </author>
+        <link href="https://alexc-9.github.io/4-shakashaka-6.html"/>
+        <id>https://alexc-9.github.io/4-shakashaka-6.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/13/250925_barns-2.png" medium="image" />
+            <category term="Puzzles"/>
+
+        <updated>2025-09-25T00:00:00-04:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://alexc-9.github.io/media/posts/13/250925_barns-2.png" alt="" />
+                    Solve here Rules Draw a single orthogonal loop that does not go&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://alexc-9.github.io/media/posts/13/250925_barns-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/13/250925_barns.png" alt="" width="494" height="494" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/13/responsive/250925_barns-xs.png 300w ,https://alexc-9.github.io/media/posts/13/responsive/250925_barns-sm.png 480w ,https://alexc-9.github.io/media/posts/13/responsive/250925_barns-md.png 768w ,https://alexc-9.github.io/media/posts/13/responsive/250925_barns-lg.png 1024w"></figure><a href="https://puzz.link/p?mines/10/10/h3m1h2g3g5g3g5q3g1h2h5j5l2j2h5h3g3q2g2g1g5g3h1m2h" target="_blank" rel="noopener noreferrer"></a></p>
+<p class="align-center"><a href="https://puzz.link/p?barns/10/10/0088ii44400o44i9820010000001084000080g000000180082000000" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p><strong>Rules</strong></p>
+<p>Draw a single orthogonal loop that does not go through walls. The loop cannot touch or overlap itself on white cells, but it may intersect itself on blue "ice" cells. On these ice cells, the loop must only travel straight (i.e. it cannot turn on a blue cell).</p>
+<p><a href="https://puzz.link/rules.html?barns" target="_blank" rel="noopener noreferrer">Example</a></p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>[#8] Nurikabe</title>
+        <author>
+            <name>alexc</name>
+        </author>
+        <link href="https://alexc-9.github.io/4-shakashaka-5.html"/>
+        <id>https://alexc-9.github.io/4-shakashaka-5.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/12/250921_nurikabe.png" medium="image" />
+            <category term="Puzzles"/>
+
+        <updated>2025-09-21T00:00:00-04:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://alexc-9.github.io/media/posts/12/250921_nurikabe.png" alt="" />
+                    Solve here Rules Shade some "water" cells so they form one orthogonally&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://alexc-9.github.io/media/posts/12/250921_nurikabe.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/12/250921_nurikabe-2.png" alt="" width="494" height="494" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/12/responsive/250921_nurikabe-2-xs.png 300w ,https://alexc-9.github.io/media/posts/12/responsive/250921_nurikabe-2-sm.png 480w ,https://alexc-9.github.io/media/posts/12/responsive/250921_nurikabe-2-md.png 768w ,https://alexc-9.github.io/media/posts/12/responsive/250921_nurikabe-2-lg.png 1024w"></figure><a href="https://puzz.link/p?mines/10/10/h3m1h2g3g5g3g5q3g1h2h5j5l2j2h5h3g3q2g2g1g5g3h1m2h" target="_blank" rel="noopener noreferrer"></a></p>
+<p class="align-center"><a href="https://puzz.link/p?nurikabe/10/10/h1p2q6k3h5m4zo7rbt" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p><strong>Rules</strong></p>
+<p>Shade some "water" cells so they form one orthogonally connected area and no 2x2 area is fully shaded. Numbers cannot be shaded. Every unshaded area is an "island" that must contain exactly one number which represents its size.</p>
+<p><a href="https://puzz.link/rules.html?nurikabe" target="_blank" rel="noopener noreferrer">Example</a></p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>[#7] Walnut (Sudoku)</title>
+        <author>
+            <name>alexc</name>
+        </author>
+        <link href="https://alexc-9.github.io/4-shakashaka-4.html"/>
+        <id>https://alexc-9.github.io/4-shakashaka-4.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/11/250831_walnut-2.png" medium="image" />
+            <category term="Puzzles"/>
+
+        <updated>2025-08-31T00:00:00-04:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://alexc-9.github.io/media/posts/11/250831_walnut-2.png" alt="" />
+                    Solve here Rules Place the digits 1 to 9 once each in&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://alexc-9.github.io/media/posts/11/250831_walnut-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/11/250831_walnut.png" alt="" width="512" height="512" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/11/responsive/250831_walnut-xs.png 300w ,https://alexc-9.github.io/media/posts/11/responsive/250831_walnut-sm.png 480w ,https://alexc-9.github.io/media/posts/11/responsive/250831_walnut-md.png 768w ,https://alexc-9.github.io/media/posts/11/responsive/250831_walnut-lg.png 1024w"></figure><a href="https://puzz.link/p?mines/10/10/h3m1h2g3g5g3g5q3g1h2h5j5l2j2h5h3g3q2g2g1g5g3h1m2h" target="_blank" rel="noopener noreferrer"></a></p>
+<p class="align-center"><a href="https://sudokupad.app/5a33pjapyd" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p><strong>Rules</strong></p>
+<p>Place the digits 1 to 9 once each in every row, column, and 3x3 box.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>[#6] Tents</title>
+        <author>
+            <name>alexc</name>
+        </author>
+        <link href="https://alexc-9.github.io/4-shakashaka-3.html"/>
+        <id>https://alexc-9.github.io/4-shakashaka-3.html</id>
+        <media:content url="https://alexc-9.github.io/media/posts/10/250828_tents.png" medium="image" />
+            <category term="Puzzles"/>
+
+        <updated>2025-08-28T00:00:00-04:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://alexc-9.github.io/media/posts/10/250828_tents.png" alt="" />
+                    Solve here Rules Place tents in some cells so that each tent&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://alexc-9.github.io/media/posts/10/250828_tents.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image post__image--center"><img loading="lazy"  src="https://alexc-9.github.io/media/posts/10/250828_tents-2.png" alt="" width="446" height="446" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://alexc-9.github.io/media/posts/10/responsive/250828_tents-2-xs.png 300w ,https://alexc-9.github.io/media/posts/10/responsive/250828_tents-2-sm.png 480w ,https://alexc-9.github.io/media/posts/10/responsive/250828_tents-2-md.png 768w ,https://alexc-9.github.io/media/posts/10/responsive/250828_tents-2-lg.png 1024w"></figure><a href="https://puzz.link/p?mines/10/10/h3m1h2g3g5g3g5q3g1h2h5j5l2j2h5h3g3q2g2g1g5g3h1m2h" target="_blank" rel="noopener noreferrer"></a></p>
+<p class="align-center"><a href="https://puzz.link/p?tents/8/8/i1rm43211234c41143" target="_blank" rel="noopener noreferrer">Solve here</a></p>
+<p><strong>Rules</strong></p>
+<p>Place tents in some cells so that each tent is orthogonally adjacent to a tree, and each tree is paired with exactly one adjacent tent. Tents cannot touch each other, not even diagonally. Clues outside the grid give the number of tents in their respective row/column.</p>
+<p><a href="https://puzz.link/rules.html?tents" target="_blank" rel="noopener noreferrer">Example</a></p>
             ]]>
         </content>
     </entry>
